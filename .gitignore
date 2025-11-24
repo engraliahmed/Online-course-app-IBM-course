@@ -3,6 +3,11 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+djangoenv/
+db.sqlite3
+*.pyc
+__pycache__/
+
 # C extensions
 *.so
 
